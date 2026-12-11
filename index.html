@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Memoria</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="img/Artemundo.ico" type="image/x-icon">
+
+</head>
+
+<body>
+
+<section class="memory-game">
+ <div class="memory-card" data-framework="react">
+    <img class="front-face" src="img/f.png" alt="Face da Carta">
+    <img class="back-face" src="img/CartaSla.png" alt="Verso da Carta">
+  </div>
+
+ <div class="memory-card" data-framework="react">
+    <img class="front-face" src="img/f.png" alt="Face da Carta">
+    <img class="back-face" src="img/CartaSla.png" alt="Verso da Carta">
+  </div>
+
+ <div class="memory-card" data-framework="angular">
+    <img class="front-face" src="img/e.png" alt="Face da Carta">
+    <img class="back-face" src="img/CartaSla.png" alt="Verso da Carta">
+  </div>
+
+ <div class="memory-card" data-framework="angular">
+    <img class="front-face" src="img/e.png" alt="Face da Carta">
+    <img class="back-face" src="img/CartaSla.png" alt="Verso da Carta">
+  </div>
+
+ <div class="memory-card" data-framework="ember">
+    <img class="front-face" src="img/d.png" alt="Face da Carta">
+    <img class="back-face" src="img/CartaSla.png" alt="Verso da Carta">
+  </div>
+
+ <div class="memory-card" data-framework="ember">
+    <img class="front-face" src="img/d.png" alt="Face da Carta">
+    <img class="back-face" src="img/CartaSla.png" alt="Verso da Carta">
+  </div>
+
+ <div class="memory-card" data-framework="vue">
+    <img class="front-face" src="img/c.png" alt="Face da Carta">
+    <img class="back-face" src="img/CartaSla.png" alt="Verso da Carta">
+  </div>
+
+ <div class="memory-card" data-framework="vue">
+    <img class="front-face" src="img/c.png" alt="Face da Carta">
+    <img class="back-face" src="img/CartaSla.png" alt="Verso da Carta">
+  </div>
+
+ <div class="memory-card" data-framework="backbone">
+    <img class="front-face" src="img/b.png" Face da Carta="Backbone">
+    <img class="back-face" src="img/CartaSla.png" alt="Verso da Carta">
+  </div>
+
+ <div class="memory-card" data-framework="backbone">
+    <img class="front-face" src="img/b.png" Face da Carta="Backbone">
+    <img class="back-face" src="img/CartaSla.png" alt="Verso da Carta">
+  </div>
+
+ <div class="memory-card" data-framework="aurelia">
+    <img class="front-face" src="img/a.png" alt="Face da Carta">
+    <img class="back-face" src="img/CartaSla.png" alt="Verso da Carta">
+  </div>
+
+ <div class="memory-card" data-framework="aurelia">
+    <img class="front-face" src="img/a.png" alt="Face da Carta">
+    <img class="back-face" src="img/CartaSla.png" alt="Verso da Carta">
+  </div>
+</section>
+
+<div class="gameResults" id="telaVitoria" hidden>
+
+    <h2>Parabens!!! Voce ganhou</h2>
+    <h3>Reiniciar?</h3>
+    <button class="button" onclick="resetGame()">
+        <h3>Reset game</h2>
+    </button>
+
+</div>
+    <script src="./jogoDaMemoria.js"></script>
+</body>
+
+</html>
